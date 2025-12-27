@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+}
+
+.content-box {
+  background: rgba(25, 25, 35, 0.85);
+  padding: 2.5rem;
+  border-radius: 15px;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+input, textarea, select {
+  margin-bottom: 1.2rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.25);
+  color: white;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar {
+  background-color: rgba(15, 15, 25, 0.95) !important;
+  border-bottom: 1px solid rgba(108, 99, 255, 0.3);
+}
+
+.card.bg-dark {
+  background-color: rgba(40, 40, 60, 0.9) !important;
+  border: 1px solid rgba(108, 99, 255, 0.2);
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(108, 99, 255, 0.2);
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #6c63ff, #4a42d4);
+  border: none;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #28a745, #1e7e34);
+  border: none;
+}
+
+.btn-warning {
+  background: linear-gradient(45deg, #ffc107, #e0a800);
+  border: none;
+}
+
+.table-dark {
+  background-color: rgba(25, 25, 35, 0.9);
+}
+
+.table-dark th {
+  background-color: rgba(108, 99, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.1);
+}

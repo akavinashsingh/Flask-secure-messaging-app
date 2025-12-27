@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="text-center mb-5">
+  <h3 class="fw-bold mb-3">Welcome back, {{ session.username }}!</h3>
+  <p class="text-muted">Secure and private messaging platform</p>
+</div>
+
+<div class="d-grid gap-3">
+  <a class="btn btn-lg btn-outline-light py-3 d-flex align-items-center justify-content-center" href="/send">
+    <span class="material-icons me-2">send</span>
+    Compose New Message
+  </a>
+  
+  <a class="btn btn-lg btn-outline-light py-3 d-flex align-items-center justify-content-center" href="/inbox">
+    <span class="material-icons me-2">inbox</span>
+    View Inbox Messages
+  </a>
+
+  {% if session.role == 'admin' %}
+    <a class="btn btn-lg btn-warning py-3 d-flex align-items-center justify-content-center fw-bold" href="/admin">
+      <span class="material-icons me-2">admin_panel_settings</span>
+      Administration Dashboard
+    </a>
+  {% endif %}
+</div>
+
+<div class="mt-5 pt-4 border-top border-secondary">
+  <p class="text-center text-muted small">
+    <span class="material-icons">verified</span>
+    End-to-end encrypted • Secure authentication • Privacy focused
+  </p>
+</div>
+
+{% endblock %}

@@ -1,0 +1,1 @@
+{"users": {"1": {"username": "admin", "password": "admin", "role": "admin"}, "7": {"username": "demo", "email": "demo@gmail.com", "password": "1234", "role": "user"}}, "messages": {"6": {"sender": "demo", "receiver": "admin", "message": "\u0005\u0010K\u0004\u001d\u0000\u0010\u0005IY%\u0016\u001cE\u0018\u001f\u001cK\u001c\u0016\u0018F", "time": "27-12-2025 20:35:25"}}}
