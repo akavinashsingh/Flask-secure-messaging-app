@@ -3,7 +3,8 @@ from tinydb import TinyDB, Query
 from datetime import datetime
 
 app = Flask(__name__)
-app.secret_key = "secretkey"
+app.secret_key = "dev-secret-for-demo-only"
+
 
 XOR_KEY = "mykey"
 
